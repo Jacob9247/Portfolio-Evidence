@@ -1,0 +1,22 @@
+March 2026 Navigate360 ‘P3 Global Intel’ Data Breach:
+- https://www.malwarebytes.com/blog/news/2026/03/hackers-claim-to-have-accessed-data-tied-to-millions-of-crime-tipsters
+
+
+March 2026 - Aura Identity Protection Data Breach: 
+- https://au.pcmag.com/security/116610/hackers-hit-aura-an-identity-protection-provider-stealing-900k-records
+- https://www.aura.com/press/release/statement-on-exposure-of-customer-information
+
+2024/25 - Massive GitHub Repository leaks:
+- https://www.techradar.com/pro/security/over-29-million-secrets-were-leaked-on-github-in-2025-and-ai-really-isnt-helping 
+- https://medium.com/@instatunnel/github-secret-leaks-the-13-million-api-credentials-sitting-in-public-repos-1a3babfb68b1
+- https://www.helpnetsecurity.com/2025/03/19/report-the-state-of-secrets-sprawl-2025/?utm_source=chatgpt.com 
+
+2024/26 - Exploitation of Fortinet Firewall Vulnerabilities:
+- https://www.upwind.io/feed/new-cve-2024-5591-zero-day-exploitation-of-fortinet-firewalls 
+- https://techcrunch.com/2025/03/17/hackers-are-exploiting-fortinet-firewall-bugs-to-plant-ransomware/
+- https://www.techradar.com/pro/security/fortinet-patches-fortigate-firewall-vulnerabilities-that-allowed-hackers-to-steal-enterprise-credentials 
+
+December 2025 - ManageMyHealth Patient Portal Data Breach:
+
+- https://www.healthcareitnews.com/news/anz/126000-affected-it-hack-patient-portal-manage-my-health 
+- https://www.rnz.co.nz/news/national/584053/manage-my-health-data-breach-a-timeline-of-what-happened-and-everything-we-know-so-far 
