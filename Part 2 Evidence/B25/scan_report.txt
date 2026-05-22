@@ -1,0 +1,7 @@
+Threat Intelligence Scan Report
+--------------------------------
+[OK] 8.8.8.8 was not found in the threat feed.
+[OK] 1.1.1.1 was not found in the threat feed.
+[ALERT] 185.220.101.1 is listed as suspicious.
+[ALERT] 45.155.205.233 is listed as suspicious.
+[OK] 192.168.1.10 was not found in the threat feed.
